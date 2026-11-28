@@ -1,21 +1,33 @@
 name: Post new articles to X
+
 on:
   push:
     branches: [main]
     paths:
       - 'source/_posts/**'
+  workflow_dispatch:  # 允许在 Actions 页面手动触发
 
 jobs:
   post:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm install
-      - run: npx hexo generate
-      - run: node tools/post-to-x.js
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Generate site
+        run: npx hexo generate
+
+      - name: Post new articles to X
+        run: node tools/post-to-x.js
         env:
           X_API_KEY: ${{ secrets.X_API_KEY }}
           X_API_SECRET: ${{ secrets.X_API_SECRET }}
