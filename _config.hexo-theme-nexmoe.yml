@@ -31,18 +31,12 @@ menu:
     回到首页:
         - /
         - icon-home
-    文章归档:
-        - /archives/
-        - icon-container
-    给我赞助:
+    真诚交友:
         - https://www.jiawo8.com
         - icon-coffee
     天下无烟:
         - https://www.sipkt.com
         - icon-coffee
-    关于博主:
-        - https://www.jiawo8.com
-        - icon-info-circle
 
 widgets:
     - name: search
