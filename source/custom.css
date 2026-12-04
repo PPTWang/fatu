@@ -124,14 +124,3 @@ body.night .share-item:hover,
 [data-theme="dark"] .share-item:hover {
     background: #3a3a3a;
 }
-
-/* 让侧边栏在桌面端跟随滚动 */
-@media (min-width: 960px) { /* 只在桌面端生效，避免影响移动端布局 */
-  .nexmoe-sidebar {
-    position: -webkit-sticky !important; /* 兼容旧版 Safari */
-    position: sticky !important;
-    top: 20px !important; /* 距离浏览器顶部的间距，可按需调整 */
-    max-height: calc(100vh - 40px); /* 限制最大高度，防止内容过长超出屏幕 */
-    overflow-y: auto; /* 当侧边栏内容超高时，自身内部出现滚动条 */
-  }
-}
