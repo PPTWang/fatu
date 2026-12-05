@@ -3,6 +3,8 @@ title: 市川美織2nd写真集_果汁29％-128
 date: 2026-12-05 22:00:00
 tags: 市川美织
 cover: https://r2.fatu.cn/blog/Ichikawa_Miori_261205_128/10004.jpg
+categories:
+  - 套图下载
 ---
 ## 简介：
 市川美织（いちかわ みおり），1994年2月12日出生于日本埼玉县，日本女歌手、偶像，日本女子偶像团体AKB48 10期生，曾为NMB48 Team B2成员，隶属于Production尾木事务所，同时是组合FANCYLABO成员之一。

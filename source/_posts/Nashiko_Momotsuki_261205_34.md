@@ -3,6 +3,8 @@ title: 桃月梨子2nd写真集_むすび-34
 date: 2026-12-05 22:00:00
 tags: 桃月梨子
 cover: https://r2.fatu.cn/blog/Nashiko_Momotsuki_261205_34/10007.webp
+categories:
+  - 套图下载
 ---
 ## 简介：
 桃月梨子（桃月なしこ），本名Oobayashi Kazuna（オオバヤシ カズナ） ，1995年11月8日出生于日本爱知县丰桥市，日本女coser、模特、演员，隶属于01familia事务所。作为人气coser、bis杂志模特活跃着，因出演《魔进战队煌辉者》而出名   。

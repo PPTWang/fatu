@@ -3,6 +3,8 @@ title: 关晓彤发布最新写真 春知晓梦不觉恰似你我当年
 date: 2026-12-03 22:00:00
 tags: 关晓彤
 cover: https://r2.fatu.cn/blog/guanxiaotong_261203/049eab39-b9bf-4d1b-8418-5475bac0c623.jpg
+categories:
+  - 写真欣赏
 ---
 ## 简介：
 关晓彤，1997年9月17日出生于北京市，毕业于北京电影学院，中国内地女演员、歌手 。

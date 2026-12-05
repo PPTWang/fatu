@@ -4,6 +4,8 @@ date: 2026-12-01 22:00:00
 tags:
   - 沈月
 cover: https://r2.fatu.cn/blog/shenyue_261201/b8583ae2-8f26-4fca-9dad-d01d3571fd1d.jpg
+categories:
+  - 写真欣赏
 ---
 
 ## 简介：

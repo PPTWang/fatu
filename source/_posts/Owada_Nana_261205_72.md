@@ -3,6 +3,8 @@ title: shupure net Extra No.780 Owada Nana-72
 date: 2026-12-05 22:00:00
 tags: 大和田南那
 cover: https://r2.fatu.cn/blog/Owada_Nana_261205_72/owada_nana_ex68.jpg
+categories:
+  - 套图下载
 ---
 ## 简介：
 大和田南那（おおわだ なな），1999年9月15日出生于日本千叶县，日本歌手、演员，前女子组合AKB48第15期成员  。

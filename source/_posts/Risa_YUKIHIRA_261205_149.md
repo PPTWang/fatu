@@ -3,6 +3,8 @@ title: FRIDAYデジタル写真集 雪平莉左「綺麗なお姉さんは、好
 date: 2026-12-05 22:00:00
 tags: 雪平莉左
 cover: https://r2.fatu.cn/blog/Risa_YUKIHIRA_261205_149/p108.jpg
+categories:
+  - 套图下载
 ---
 ## 简介：
 雪平莉左（Risa YUKIHIRA），女，1994年6月17日出生于日本爱知县，日本写真偶像、女演员。

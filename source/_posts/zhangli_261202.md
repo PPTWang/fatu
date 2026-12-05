@@ -3,6 +3,8 @@ title: 张俪睡衣写真
 date: 2026-12-02 22:00:00
 tags: 张俪
 cover: https://r2.fatu.cn/blog/zhangli_261202/e8dd7dac-3a03-47e6-ace8-058162a161b9.jpg
+categories:
+  - 写真欣赏
 ---
 ## 简介：
 张俪，本名张丽，1984年6月8日出生于广西壮族自治区桂林市，毕业于中央戏剧学院，中国内地女演员。

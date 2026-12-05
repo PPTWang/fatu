@@ -3,6 +3,8 @@ title: Shida Yuumi - shupure net Extra No.595-76
 date: 2026-12-05 22:00:00
 tags: 志田友美
 cover: https://r2.fatu.cn/blog/Shida_Yuumi_261205_76/shida_yuumi_ex37.jpg
+categories:
+  - 套图下载
 ---
 ## 简介：
 志田友美（日文名：しだ ゆうみ，昵称：Yuumi酱），出生于1997年2月11日，日本岩手县盛冈市人，日本女偶像歌手、演员、模特。

@@ -3,6 +3,8 @@ title: shupure net Extra No.707 Ishida Anna-71
 date: 2026-12-05 22:00:00
 tags: 石田安奈
 cover: https://r2.fatu.cn/blog/Ishida_Anna_261205_71/ishida_anna_ex11.jpg
+categories:
+  - 套图下载
 ---
 ## 简介：
 石田安奈（いしだ あんな），1996年5月27日出生于日本爱知县，日本女歌手，现属ANNA24事务所 。

@@ -3,6 +3,8 @@ title: [Bejean]Yumi_Kawamura[2010.02]-42
 date: 2026-12-05 22:00:00
 tags: 川村由美
 cover: https://r2.fatu.cn/blog/Yumi_Kawamura-261205_42/19.jpg
+categories:
+  - 套图下载
 ---
 ## 简介：
 川村由美,资料无从查询。

@@ -3,6 +3,8 @@ title: FRIDAYデジタル写真集 貴島明日香 そばにいるね 完全版-
 date: 2026-12-05 22:00:00
 tags: 贵岛明日香
 cover: https://r2.fatu.cn/blog/Kijima_Asuka_261205_84/hoshinagi.cc_059.png
+categories:
+  - 套图下载
 ---
 ## 简介：
 贵岛明日香（きじま あすか，Kijima Asuka），1996年2月15日出生于日本兵库县神户市，日本模特、演员，现为TRAPEZISTE事务所旗下艺人  。

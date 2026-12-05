@@ -3,6 +3,8 @@ title: 堀口真帆写真-34
 date: 2026-12-05 22:00:00
 tags: 堀口真帆
 cover: https://r2.fatu.cn/blog/Maho_Horiguchi_261205_34/10013.jpg
+categories:
+  - 套图下载
 ---
 ## 简介：
 堀口真帆（ほりぐち まほ，Maho Horiguchi），2008年10月10日出生于日本东京都，日本女演员、模特，现所属经纪公司为株式会社コンテンツ・スリー 。

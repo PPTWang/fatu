@@ -3,6 +3,8 @@ title: 孙嘉梵纽约街头写真曝光 明艳灵动星味十足
 date: 2026-12-03 22:00:00
 tags: 孙嘉梵
 cover: https://r2.fatu.cn/blog/sunjiafan_261203/f4a3d6b1-6230-42a3-a154-a82e95543f2d.jpg
+categories:
+  - 写真欣赏
 ---
 
 ## 简介：

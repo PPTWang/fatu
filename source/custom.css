@@ -124,3 +124,18 @@ body.night .share-item:hover,
 [data-theme="dark"] .share-item:hover {
     background: #3a3a3a;
 }
+
+/* 侧边栏搜索框：输入文字改为白色，背景保持不变 */
+.nexmoe-search input#search_value {
+  color: #fff !important;
+}
+
+/* 占位提示文字（“搜索”）改为半透明白 */
+.nexmoe-search input#search_value::placeholder {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+/* 兼容旧版 WebKit 浏览器 */
+.nexmoe-search input#search_value::-webkit-input-placeholder {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
