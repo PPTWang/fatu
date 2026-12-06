@@ -6,11 +6,16 @@
         <% const toc_obj = toc(page.content, {list_number: true}); %>
         <% if (toc_obj.length > 0) { %>
         <button class="mdui-fab catalog" style="overflow:unset;">
-            <i class="nexmoefont icon-i-catalog"></i>
-            <div class="nexmoe-toc">
-                <%- toc_obj %>
-            </div>
-        </button>
+        <i class="nexmoefont icon-i-catalog"></i>
+        <div class="nexmoe-toc">
+        <%- toc_obj %>
+        <ol class="toc">
+            <li class="toc-item toc-level-2">
+                <a class="toc-link" href="#twikoo"><span class="toc-text">留言区</span></a>
+            </li>
+         </ol>
+        </div>
+         </button>
         <% } %>
 
         <%} %>
