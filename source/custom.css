@@ -133,16 +133,18 @@ body.night .share-item:hover,
 
 /* ========== 悬浮按钮：上一篇 / 下一篇 / 二维码 ========== */
 
-/* 上一篇 / 下一篇：flex 居中 + 间距 */
+/* 上一篇 / 下一篇：居中布局 + 允许封面面板溢出 */
 .post-nav-btn {
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
   margin-top: 8px;
   padding: 0 !important;
+  position: relative;
+  overflow: visible !important;
 }
 
-/* 微信按钮：flex 居中 + 允许面板溢出 */
+/* 微信按钮：居中布局 + 允许二维码面板溢出 */
 .wechat-qr-btn {
   display: flex !important;
   align-items: center !important;
@@ -158,15 +160,6 @@ body.night .share-item:hover,
   width: 28px;
   height: 28px;
 }
-
-/* 如果想让按钮整体变大，取消下面注释并把 64px 调成想要的值 */
-/*
-.post-nav-btn,
-.wechat-qr-btn {
-  width: 64px !important;
-  height: 64px !important;
-}
-*/
 
 /* 二维码悬停面板 */
 .wechat-qr-panel {
@@ -189,4 +182,34 @@ body.night .share-item:hover,
 }
 .wechat-qr-btn:hover .wechat-qr-panel {
   display: block;
+}
+
+/* 上一篇 / 下一篇：封面图悬停面板 */
+.post-nav-cover {
+  display: none;
+  position: absolute;
+  right: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+  margin-right: 10px;
+  padding: 6px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+}
+.post-nav-cover img {
+  display: block;
+  width: 180px;
+  height: auto;
+  border-radius: 4px;
+}
+.post-nav-btn:hover .post-nav-cover {
+  display: block;
+}
+
+/* 暗色模式适配 */
+body.night .post-nav-cover,
+[data-theme="dark"] .post-nav-cover {
+  background: #2a2a2a;
 }

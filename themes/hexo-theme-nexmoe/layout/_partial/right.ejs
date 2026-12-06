@@ -4,20 +4,33 @@
         <% if (page.toc || theme.function.globalToc){ %>
         
        <% if (is_post()) { %>
+
 <% if (page.prev) { %>
 <a href="<%- url_for(page.prev.path) %>" class="mdui-fab post-nav-btn" title="上一篇：<%= page.prev.title %>">
     <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
         <path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
     </svg>
+    <% if (page.prev.cover) { %>
+    <div class="post-nav-cover">
+        <img src="<%- url_for(page.prev.cover) %>" alt="<%= page.prev.title %>">
+    </div>
+    <% } %>
 </a>
 <% } %>
+
 <% if (page.next) { %>
 <a href="<%- url_for(page.next.path) %>" class="mdui-fab post-nav-btn" title="下一篇：<%= page.next.title %>">
     <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
         <path d="M8.59 16.59 10 18l6-6-6-6-1.41 1.41L13.17 12z"/>
     </svg>
+    <% if (page.next.cover) { %>
+    <div class="post-nav-cover">
+        <img src="<%- url_for(page.next.cover) %>" alt="<%= page.next.title %>">
+    </div>
+    <% } %>
 </a>
 <% } %>
+
 <button class="mdui-fab wechat-qr-btn" title="微信公众号">
     <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
         <path d="M8.5 2C4.36 2 1 4.91 1 8.5c0 2.08 1.13 3.94 2.89 5.13L3 16l2.45-1.32C6.24 14.88 7.34 15 8.5 15c.17 0 .34-.01.51-.02C9 14.99 9 14.99 9 15c0 3.87 3.13 7 7 7 1.1 0 2.14-.26 3.07-.72L21.5 22l-.53-2.42C22.23 18.6 23 16.88 23 15c0-3.87-3.13-7-7-7-.34 0-.67.02-1 .07C14.6 5.14 11.79 2 8.5 2zm-2.2 8.5c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm4.4 0c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zM16 11c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm3.5 3.5c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-3.5 0c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1z"/>
