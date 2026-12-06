@@ -69,5 +69,3 @@ categories:
 ![路人写真](https://r2.fatu.cn/blog/White_Yoga_Pants_261206_216/B35A0270.JPG)
 ![路人写真](https://r2.fatu.cn/blog/White_Yoga_Pants_261206_216/B35A0277.JPG)
 {% endgallery %}
-
-> （注：部分内容由豆包 AI 生成）

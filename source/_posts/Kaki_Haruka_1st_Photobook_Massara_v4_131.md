@@ -71,5 +71,3 @@ categories:
 ![贺喜遥香写真](https://r2.fatu.cn/blog/Kaki_Haruka_1st_Photobook_Massara_v4_131/Kaki_Haruka_1st_Photobook_Page_150.jpg)
 ![贺喜遥香写真](https://r2.fatu.cn/blog/Kaki_Haruka_1st_Photobook_Massara_v4_131/Kaki_Haruka_1st_Photobook_Page_151.jpg)
 {% endgallery %}
-
-> （注：部分内容由豆包 AI 生成）

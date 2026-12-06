@@ -75,5 +75,3 @@ categories:
 ![武田玲奈写真](https://r2.fatu.cn/blog/Rena_Takeda_261206_30/0029.jpg)
 ![武田玲奈写真](https://r2.fatu.cn/blog/Rena_Takeda_261206_30/0030.jpg)
 {% endgallery %}
-
-> （注：部分内容由豆包 AI 生成）

@@ -70,5 +70,3 @@ categories:
 ![堀北真希写真](https://r2.fatu.cn/blog/Horikita_Maki_Cinematic_261206_127/093.jpg)
 ![堀北真希写真](https://r2.fatu.cn/blog/Horikita_Maki_Cinematic_261206_127/094.jpg)
 {% endgallery %}
-
-> （注：部分内容由豆包 AI 生成）

@@ -69,5 +69,3 @@ categories:
 ![后藤真希写真](https://r2.fatu.cn/blog/Maki_Goto_Dear_261206_158/Dear_157.jpg)
 ![后藤真希写真](https://r2.fatu.cn/blog/Maki_Goto_Dear_261206_158/Dear_2.jpg)
 {% endgallery %}
-
-> （注：部分内容由豆包 AI 生成）

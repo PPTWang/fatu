@@ -71,5 +71,3 @@ categories:
 ![绫濑遥写真](https://r2.fatu.cn/blog/Haruka_Ayase_261206_36/034_JPOP_ru.jpg)
 ![绫濑遥写真](https://r2.fatu.cn/blog/Haruka_Ayase_261206_36/035_JPOP_ru.jpg)
 {% endgallery %}
-
-> （注：部分内容由豆包 AI 生成）

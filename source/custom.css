@@ -1,4 +1,4 @@
-/* 推荐区域整体 */
+/* ========== 推荐区域 ========== */
 .hexo-article-recommender-section {
   margin: 40px 0;
 }
@@ -20,14 +20,14 @@
   white-space: nowrap;
 }
 
-/* 卡片网格布局：控制列数和间距 */
+/* 卡片网格布局 */
 .hexo-article-recommender-posts {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); /* 列宽可调 */
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
   gap: 20px;
 }
 
-/* 单个卡片：长宽由封面图的宽高比决定 */
+/* 单个卡片 */
 .hexo-article-recommender-card {
   background: #fff;
   border-radius: 10px;
@@ -39,17 +39,16 @@
   transform: translateY(-3px);
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
 }
-
 .hexo-article-recommender-card-link {
   display: block;
   text-decoration: none;
   color: inherit;
 }
 
-/* 头图容器：通过 padding-top 控制宽高比，16:9 即 56.25% */
+/* 头图容器：16:9 比例 */
 .hexo-article-recommender-cover {
   width: 100%;
-  padding-top: 56.25%; /* 16:9；如果想让卡片更方，可改为 75% (4:3) 或 100% (1:1) */
+  padding-top: 56.25%;
   position: relative;
   overflow: hidden;
   background: #f5f5f5;
@@ -60,10 +59,10 @@
   left: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover; /* 保证图片填满容器且不变形 */
+  object-fit: cover;
 }
 
-/* 标题：只显示一行，超出省略 */
+/* 标题：单行省略 */
 .hexo-article-recommender-title {
   padding: 12px;
   font-size: 14px;
@@ -75,67 +74,119 @@
   white-space: nowrap;
 }
 
-/* 分享按钮与面板 */
+/* ========== 分享按钮与面板 ========== */
 .nexmoe-tool {
-    position: relative;
+  position: relative;
 }
 
 .share-panel {
-    position: absolute;
-    right: 100%;
-    top: 0;
-    margin-right: 10px;
-    background: #fff;
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-    padding: 6px 0;
-    min-width: 130px;
-    z-index: 1000;
-    display: none;
-    flex-direction: column;
+  position: absolute;
+  right: 100%;
+  top: 0;
+  margin-right: 10px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 6px 0;
+  min-width: 130px;
+  z-index: 1000;
+  display: none;
+  flex-direction: column;
 }
-
 .share-panel.share-panel-open {
-    display: flex;
+  display: flex;
 }
-
 .share-item {
-    padding: 8px 16px;
-    color: #333;
-    text-decoration: none;
-    font-size: 14px;
-    white-space: nowrap;
-    cursor: pointer;
+  padding: 8px 16px;
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+  white-space: nowrap;
+  cursor: pointer;
 }
-
 .share-item:hover {
-    background: #f5f5f5;
+  background: #f5f5f5;
 }
-
 body.night .share-panel,
 [data-theme="dark"] .share-panel {
-    background: #2a2a2a;
+  background: #2a2a2a;
 }
 body.night .share-item,
 [data-theme="dark"] .share-item {
-    color: #eee;
+  color: #eee;
 }
 body.night .share-item:hover,
 [data-theme="dark"] .share-item:hover {
-    background: #3a3a3a;
+  background: #3a3a3a;
 }
 
-/* 侧边栏搜索框：输入文字改为白色，背景保持不变 */
+/* ========== 侧边栏搜索框 ========== */
 .nexmoe-search input#search_value {
   color: #fff !important;
 }
-
-/* 占位提示文字（“搜索”）改为半透明白 */
 .nexmoe-search input#search_value::placeholder {
   color: rgba(255, 255, 255, 0.7) !important;
 }
-
-/* 兼容旧版 WebKit 浏览器 */
 .nexmoe-search input#search_value::-webkit-input-placeholder {
   color: rgba(255, 255, 255, 0.7) !important;
+}
+
+/* ========== 悬浮按钮：上一篇 / 下一篇 / 二维码 ========== */
+
+/* 上一篇 / 下一篇：flex 居中 + 间距 */
+.post-nav-btn {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin-top: 8px;
+  padding: 0 !important;
+}
+
+/* 微信按钮：flex 居中 + 允许面板溢出 */
+.wechat-qr-btn {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  position: relative;
+  overflow: visible !important;
+  padding: 0 !important;
+}
+
+/* 三个新按钮统一放大图标 */
+.post-nav-btn svg,
+.wechat-qr-btn svg {
+  width: 28px;
+  height: 28px;
+}
+
+/* 如果想让按钮整体变大，取消下面注释并把 64px 调成想要的值 */
+/*
+.post-nav-btn,
+.wechat-qr-btn {
+  width: 64px !important;
+  height: 64px !important;
+}
+*/
+
+/* 二维码悬停面板 */
+.wechat-qr-panel {
+  display: none;
+  position: absolute;
+  right: 100%;
+  top: 0;
+  margin-right: 10px;
+  padding: 8px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+}
+.wechat-qr-panel img {
+  display: block;
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+}
+.wechat-qr-btn:hover .wechat-qr-panel {
+  display: block;
 }

@@ -71,5 +71,3 @@ categories:
 ![绫濑遥写真](https://r2.fatu.cn/blog/birth_in_BALI_HiDo_NaStu_Other_261206_198/076.jpeg)
 ![绫濑遥写真](https://r2.fatu.cn/blog/birth_in_BALI_HiDo_NaStu_Other_261206_198/077.jpeg)
 {% endgallery %}
-
-> （注：部分内容由豆包 AI 生成）
