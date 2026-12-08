@@ -217,6 +217,6 @@ body.night .post-nav-cover,
 /* 移动端：悬浮按钮组整体上移，避免挡住留言入口 */
 @media (max-width: 959px) {
   .nexmoe-fixed {
-    bottom: 150px;
+    bottom: 300px;
   }
 }
