@@ -41,7 +41,3 @@ categories:
 ![林志玲写真](https://r2.fatu.cn/2026/06/112314682.jpg)
 ![林志玲写真](https://r2.fatu.cn/2026/06/112314921.jpg)
 {% endgallery %}
-
-AI生成
-
-<!-- anygen-aigc:v1 AIGC: {"AIGC":{"Label":"1","ContentProducer":"001191340000711771143J00000","ProduceID":"aa965f1fe92921a91c6af2a2fd53ff7565581abf33f8931921779da0df4ca770","ReservedCode1":"","ContentPropagator":"001191340000711771143J00000","PropagateID":"aa965f1fe92921a91c6af2a2fd53ff7565581abf33f8931921779da0df4ca770","ReservedCode2":""}} -->

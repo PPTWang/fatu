@@ -51,9 +51,6 @@ categories:
 ### 单击图片可以开启幻灯浏览模式
 
 {% gallery %}
-![谷桃子写真](https://r2.fatu.cn/2026/02/pCloud-2-1.png)
-![谷桃子写真](https://r2.fatu.cn/2026/02/mf_logo_u1_full_color_reversed.png)
-![谷桃子写真](https://r2.fatu.cn/2026/02/send-1.png)
 ![谷桃子写真](https://r2.fatu.cn/2026/10/01-4.jpg)
 ![谷桃子写真](https://r2.fatu.cn/2026/10/02-4.jpg)
 ![谷桃子写真](https://r2.fatu.cn/2026/10/03-3.jpg)

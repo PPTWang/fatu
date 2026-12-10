@@ -51,9 +51,6 @@ categories:
 ### 单击图片可以开启幻灯浏览模式
 
 {% gallery %}
-![髙野真央写真](https://r2.fatu.cn/2026/02/pCloud-2-1.png)
-![髙野真央写真](https://r2.fatu.cn/2026/02/mf_logo_u1_full_color_reversed.png)
-![髙野真央写真](https://r2.fatu.cn/2026/02/send-1.png)
 ![髙野真央写真](https://r2.fatu.cn/2026/10/10001.jpg)
 ![髙野真央写真](https://r2.fatu.cn/2026/10/10002.jpg)
 ![髙野真央写真](https://r2.fatu.cn/2026/10/10004.jpg)

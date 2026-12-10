@@ -71,7 +71,3 @@ categories:
 ![佐佐木希写真](https://r2.fatu.cn/2026/02/sasaki01_01_02.jpg)
 ![佐佐木希写真](https://r2.fatu.cn/2026/02/sasaki01_01_01.jpg)
 {% endgallery %}
-
-AI生成
-
-<!-- anygen-aigc:v1 AIGC: {"AIGC":{"Label":"1","ContentProducer":"001191340000711771143J00000","ProduceID":"ced68a29ebfeba32bf61e5ef3b7f13242324892a9838291b714a0f6c711d2695","ReservedCode1":"","ContentPropagator":"001191340000711771143J00000","PropagateID":"ced68a29ebfeba32bf61e5ef3b7f13242324892a9838291b714a0f6c711d2695","ReservedCode2":""}} -->

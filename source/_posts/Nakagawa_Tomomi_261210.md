@@ -51,9 +51,6 @@ categories:
 ### 单击图片可以开启幻灯浏览模式
 
 {% gallery %}
-![中川朋美写真](https://r2.fatu.cn/2026/02/pCloud-2-1.png)
-![中川朋美写真](https://r2.fatu.cn/2026/02/mf_logo_u1_full_color_reversed.png)
-![中川朋美写真](https://r2.fatu.cn/2026/02/send-1.png)
 ![中川朋美写真](https://r2.fatu.cn/2026/10/avidol.us-001.jpg)
 ![中川朋美写真](https://r2.fatu.cn/2026/10/avidol.us-002.jpg)
 ![中川朋美写真](https://r2.fatu.cn/2026/10/avidol.us-003.jpg)

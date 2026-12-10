@@ -27,9 +27,6 @@ categories:
 ## 写真欣赏：
 {% gallery %}
 ![章若楠写真](https://r2.fatu.cn/2026/10/3e736edd-61d0-4128-9965-b287c8be39e0.png)
-![章若楠写真](/wp-content/uploads/2026/10/cd04b230-e90d-4aa5-8a67-2e9c17f720e8.png)
-![章若楠写真](/wp-content/uploads/2026/10/3c78cbbb-3153-4805-a143-2e1de6c0a79d.png)
-![章若楠写真](/wp-content/uploads/2026/10/16d2f040-2ffd-46a6-91f2-858364208fa7.png)
 ![章若楠写真](https://r2.fatu.cn/2026/10/832d528c-9879-4df1-8049-8177a38dc525.png)
 ![章若楠写真](https://r2.fatu.cn/2026/10/d79c3c8b-fa1c-4abd-8abe-aa476cacad76.png)
 ![章若楠写真](https://r2.fatu.cn/2026/10/8cfe706b-fcf9-4111-951c-3dcf4475d6ed.png)
