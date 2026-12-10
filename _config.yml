@@ -128,3 +128,6 @@ article_recommender:
   inject: false            # 自动注入到文章底部，false 则需手动在模板中调用
   strategy: balanced      # balanced / title-focused / content-focused
   default_count: 6        # 推荐文章数量
+
+sitemap:
+  path: sitemap.xml
