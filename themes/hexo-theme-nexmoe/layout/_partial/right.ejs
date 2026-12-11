@@ -2,89 +2,108 @@
     <div class="nexmoe-tool">
 
         <% if (page.toc || theme.function.globalToc){ %>
-        
-       <% if (is_post()) { %>
 
-<% if (page.prev) { %>
-<a href="<%- url_for(page.prev.path) %>" class="mdui-fab post-nav-btn" title="上一篇：<%= page.prev.title %>">
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-        <path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
-    </svg>
-    <% if (page.prev.cover) { %>
-    <div class="post-nav-cover">
-        <img src="<%- url_for(page.prev.cover) %>" alt="<%= page.prev.title %>">
-    </div>
-    <% } %>
-</a>
-<% } %>
-
-<% if (page.next) { %>
-<a href="<%- url_for(page.next.path) %>" class="mdui-fab post-nav-btn" title="下一篇：<%= page.next.title %>">
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-        <path d="M8.59 16.59 10 18l6-6-6-6-1.41 1.41L13.17 12z"/>
-    </svg>
-    <% if (page.next.cover) { %>
-    <div class="post-nav-cover">
-        <img src="<%- url_for(page.next.cover) %>" alt="<%= page.next.title %>">
-    </div>
-    <% } %>
-</a>
-<% } %>
-
-<button class="mdui-fab wechat-qr-btn" title="微信公众号">
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-        <path d="M8.5 2C4.36 2 1 4.91 1 8.5c0 2.08 1.13 3.94 2.89 5.13L3 16l2.45-1.32C6.24 14.88 7.34 15 8.5 15c.17 0 .34-.01.51-.02C9 14.99 9 14.99 9 15c0 3.87 3.13 7 7 7 1.1 0 2.14-.26 3.07-.72L21.5 22l-.53-2.42C22.23 18.6 23 16.88 23 15c0-3.87-3.13-7-7-7-.34 0-.67.02-1 .07C14.6 5.14 11.79 2 8.5 2zm-2.2 8.5c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm4.4 0c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zM16 11c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm3.5 3.5c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-3.5 0c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1z"/>
-    </svg>
-    <div class="wechat-qr-panel">
-        <img src="/img/qrcode_wechat.jpg" alt="微信公众号二维码">
-    </div>
-</button>
-<% } %>
         <% const toc_obj = toc(page.content, {list_number: true}); %>
         <% if (toc_obj.length > 0) { %>
         <button class="mdui-fab catalog" style="overflow:unset;">
-        <i class="nexmoefont icon-i-catalog"></i>
-        <div class="nexmoe-toc">
-        <%- toc_obj %>
-        <ol class="toc">
-            <li class="toc-item toc-level-2">
-                <a class="toc-link" href="#twikoo"><span class="toc-text">留言区</span></a>
-            </li>
-         </ol>
-        </div>
-         </button>
+            <i class="nexmoefont icon-i-catalog"></i>
+            <div class="nexmoe-toc">
+                <%- toc_obj %>
+                <ol class="toc">
+                    <li class="toc-item toc-level-2">
+                        <a class="toc-link" href="#twikoo"><span class="toc-text">留言区</span></a>
+                    </li>
+                </ol>
+            </div>
+        </button>
         <% } %>
 
         <%} %>
 
         <% if (is_post()) { %>
+
+        <% if (page.prev) { %>
+        <a href="<%- url_for(page.prev.path) %>" class="mdui-fab post-nav-btn" title="上一篇：<%= page.prev.title %>">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+            </svg>
+            <% if (page.prev.cover) { %>
+            <div class="post-nav-cover">
+                <img src="<%- url_for(page.prev.cover) %>" alt="<%= page.prev.title %>">
+            </div>
+            <% } %>
+        </a>
+        <% } %>
+
+        <% if (page.next) { %>
+        <a href="<%- url_for(page.next.path) %>" class="mdui-fab post-nav-btn" title="下一篇：<%= page.next.title %>">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M8.59 16.59 10 18l6-6-6-6-1.41 1.41L13.17 12z"/>
+            </svg>
+            <% if (page.next.cover) { %>
+            <div class="post-nav-cover">
+                <img src="<%- url_for(page.next.cover) %>" alt="<%= page.next.title %>">
+            </div>
+            <% } %>
+        </a>
+        <% } %>
+
+        <button class="mdui-fab wechat-qr-btn" title="微信公众号">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M8.5 2C4.36 2 1 4.91 1 8.5c0 2.08 1.13 3.94 2.89 5.13L3 16l2.45-1.32C6.24 14.88 7.34 15 8.5 15c.17 0 .34-.01.51-.02C9 14.99 9 14.99 9 15c0 3.87 3.13 7 7 7 1.1 0 2.14-.26 3.07-.72L21.5 22l-.53-2.42C22.23 18.6 23 16.88 23 15c0-3.87-3.13-7-7-7-.34 0-.67.02-1 .07C14.6 5.14 11.79 2 8.5 2zm-2.2 8.5c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm4.4 0c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zM16 11c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm3.5 3.5c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-3.5 0c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1z"/>
+            </svg>
+            <div class="wechat-qr-panel">
+                <img src="/img/qrcode_wechat.jpg" alt="微信公众号二维码">
+            </div>
+        </button>
+
         <button class="mdui-fab share-toggle" id="share-toggle" title="分享文章">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
                 <path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92-1.31-2.92-2.92-2.92z"/>
             </svg>
         </button>
+
+        <div class="share-panel" id="share-panel">
+            <div class="share-grid">
+                <a class="share-icon-item" data-platform="wechat">
+                    <span class="share-icon-circle share-icon-wechat">微</span>
+                    <span class="share-icon-label">微信</span>
+                </a>
+                <a class="share-icon-item" data-platform="qq">
+                    <span class="share-icon-circle share-icon-qq">Q</span>
+                    <span class="share-icon-label">QQ</span>
+                </a>
+                <a class="share-icon-item" data-platform="weibo">
+                    <span class="share-icon-circle share-icon-weibo">博</span>
+                    <span class="share-icon-label">微博</span>
+                </a>
+                <a class="share-icon-item" data-platform="twitter">
+                    <span class="share-icon-circle share-icon-x">X</span>
+                    <span class="share-icon-label">X</span>
+                </a>
+                <a class="share-icon-item" data-platform="facebook">
+                    <span class="share-icon-circle share-icon-fb">f</span>
+                    <span class="share-icon-label">Facebook</span>
+                </a>
+                <a class="share-icon-item" data-platform="linkedin">
+                    <span class="share-icon-circle share-icon-li">in</span>
+                    <span class="share-icon-label">LinkedIn</span>
+                </a>
+                <a class="share-icon-item" data-platform="copy">
+                    <span class="share-icon-circle share-icon-copy">链</span>
+                    <span class="share-icon-label">复制</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="wechat-share-qr" id="wechat-share-qr">
+            <img id="wechat-share-qr-img" src="" alt="微信扫码分享">
+            <p>微信扫码打开页面</p>
+        </div>
+
         <% } %>
 
         <a href="#nexmoe-content" class="backtop toc-link" aria-label="Back To Top" title="top"><button class="mdui-fab mdui-ripple"><i class="nexmoefont icon-caret-top"></i></button></a>
-
-        <% if (is_post()) { %>
-       <div class="share-panel" id="share-panel">
-    <a class="share-item" data-platform="wechat">微信</a>
-    <a class="share-item" data-platform="qq">QQ</a>
-    <a class="share-item" data-platform="weibo">微博</a>
-    <a class="share-item" data-platform="twitter">X (Twitter)</a>
-    <a class="share-item" data-platform="facebook">Facebook</a>
-    <a class="share-item" data-platform="linkedin">LinkedIn</a>
-    <a class="share-item" data-platform="copy">复制链接</a>
-       </div>
-
-<!-- 微信二维码浮层，默认隐藏 -->
-       <div class="wechat-share-qr" id="wechat-share-qr">
-    <img id="wechat-share-qr-img" src="" alt="微信扫码分享">
-    <p>微信扫码打开页面</p>
-       </div>
-        <% } %>
-
     </div>
 </div>
 
@@ -102,25 +121,34 @@
     });
 
     document.addEventListener('click', function(e) {
-    if (!sharePanel.contains(e.target) && !shareBtn.contains(e.target)) {
-        sharePanel.classList.remove('share-panel-open');
-    }
-    // 关闭微信二维码
-    var qrBox = document.getElementById('wechat-share-qr');
-    if (qrBox && !qrBox.contains(e.target) && e.target.getAttribute('data-platform') !== 'wechat') {
-        qrBox.classList.remove('wechat-share-qr-open');
-    }
+        if (!sharePanel.contains(e.target) && !shareBtn.contains(e.target)) {
+            sharePanel.classList.remove('share-panel-open');
+        }
+        var qrBox = document.getElementById('wechat-share-qr');
+        if (qrBox && !qrBox.contains(e.target) && !e.target.closest('.share-icon-item[data-platform="wechat"]')) {
+            qrBox.classList.remove('wechat-share-qr-open');
+        }
     });
 
     var url = encodeURIComponent(window.location.href);
     var title = encodeURIComponent(document.title);
 
     sharePanel.addEventListener('click', function(e) {
-        var platform = e.target.getAttribute('data-platform');
-        if (!platform) return;
-
+        var item = e.target.closest('.share-icon-item');
+        if (!item) return;
+        var platform = item.getAttribute('data-platform');
         var shareUrl = '';
+
         switch (platform) {
+            case 'wechat':
+                var qrBox = document.getElementById('wechat-share-qr');
+                var qrImg = document.getElementById('wechat-share-qr-img');
+                qrImg.src = 'https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=' + url;
+                qrBox.classList.add('wechat-share-qr-open');
+                return;
+            case 'qq':
+                shareUrl = 'https://connect.qq.com/widget/shareqq/index.html?url=' + url + '&title=' + title;
+                break;
             case 'weibo':
                 shareUrl = 'https://service.weibo.com/share/share.php?url=' + url + '&title=' + title;
                 break;
@@ -133,18 +161,6 @@
             case 'linkedin':
                 shareUrl = 'https://www.linkedin.com/sharing/share-offsite/?url=' + url;
                 break;
-            case 'qq':
-            shareUrl = 'https://connect.qq.com/widget/shareqq/index.html?url=' + url + '&title=' + title;
-                break;
-            case 'wechat':
-                   // 微信没有网页分享接口，显示二维码让用户扫码
-                   var qrBox = document.getElementById('wechat-share-qr');
-                   var qrImg = document.getElementById('wechat-share-qr-img');
-                  // 用在线 API 生成二维码，尺寸 180x180
-                  qrImg.src = 'https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=' + url;
-                  qrBox.classList.add('wechat-share-qr-open');
-                  // 点击面板外时关闭二维码（在已有的 document click 监听里处理）
-                  return;
             case 'copy':
                 var temp = document.createElement('textarea');
                 temp.value = window.location.href;
@@ -152,6 +168,7 @@
                 temp.select();
                 try {
                     document.execCommand('copy');
+                    alert('链接已复制');
                 } catch (err) {
                     alert('复制失败，请手动复制地址栏链接');
                 }
