@@ -220,3 +220,45 @@ body.night .post-nav-cover,
     bottom: 300px;
   }
 }
+
+/* 微信分享二维码浮层 */
+.wechat-share-qr {
+    display: none;
+    position: absolute;
+    right: 100%;
+    top: 0;
+    margin-right: 10px;
+    padding: 12px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1001;
+    text-align: center;
+}
+
+.wechat-share-qr.wechat-share-qr-open {
+    display: block;
+}
+
+.wechat-share-qr img {
+    display: block;
+    width: 180px;
+    height: 180px;
+    margin: 0 auto;
+}
+
+.wechat-share-qr p {
+    margin: 8px 0 0;
+    font-size: 12px;
+    color: #666;
+}
+
+/* 暗色模式适配 */
+body.night .wechat-share-qr,
+[data-theme="dark"] .wechat-share-qr {
+    background: #2a2a2a;
+}
+body.night .wechat-share-qr p,
+[data-theme="dark"] .wechat-share-qr p {
+    color: #ccc;
+}
