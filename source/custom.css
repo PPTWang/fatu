@@ -81,12 +81,11 @@
   color: rgba(255, 255, 255, 0.7) !important;
 }
 
-/* ========== 悬浮按钮公共 ========== */
+/* ========== 悬浮按钮 ========== */
 .nexmoe-tool {
   position: relative;
 }
 
-/* 上一篇 / 下一篇 */
 .post-nav-btn {
   display: flex !important;
   align-items: center !important;
@@ -97,7 +96,6 @@
   overflow: visible !important;
 }
 
-/* 微信二维码按钮 */
 .wechat-qr-btn {
   display: flex !important;
   align-items: center !important;
@@ -107,7 +105,6 @@
   padding: 0 !important;
 }
 
-/* 分享按钮 */
 .share-toggle {
   display: flex !important;
   align-items: center !important;
@@ -118,7 +115,6 @@
   overflow: visible !important;
 }
 
-/* 图标放大 */
 .post-nav-btn svg,
 .wechat-qr-btn svg,
 .share-toggle svg {
@@ -173,68 +169,34 @@
   display: block;
 }
 
-/* ========== 分享面板：图标网格 ========== */
+/* ========== 分享面板：文字列表 ========== */
 .share-panel {
   display: none;
   position: absolute;
   right: 100%;
   top: 0;
   margin-right: 10px;
-  padding: 12px;
   background: #fff;
   border-radius: 8px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 6px 0;
+  min-width: 130px;
   z-index: 1000;
-  width: 260px;
+  flex-direction: column;
 }
 .share-panel.share-panel-open {
-  display: block;
-}
-
-.share-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 12px 8px;
-}
-
-.share-icon-item {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 6px;
+}
+.share-item {
+  padding: 8px 16px;
+  color: #333;
   text-decoration: none;
-  color: #555;
+  font-size: 14px;
+  white-space: nowrap;
   cursor: pointer;
 }
-
-.share-icon-circle {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  color: #fff;
-  font-size: 16px;
-  font-weight: 600;
-  transition: opacity 0.2s;
-}
-.share-icon-item:hover .share-icon-circle {
-  opacity: 0.8;
-}
-
-.share-icon-wechat { background: #07c160; }
-.share-icon-qq { background: #12b7f5; }
-.share-icon-weibo { background: #e6162d; }
-.share-icon-x { background: #000; }
-.share-icon-fb { background: #1877f2; }
-.share-icon-li { background: #0a66c2; }
-.share-icon-copy { background: #888; }
-
-.share-icon-label {
-  font-size: 11px;
-  color: #666;
-  white-space: nowrap;
+.share-item:hover {
+  background: #f5f5f5;
 }
 
 /* ========== 微信分享二维码浮层 ========== */
@@ -266,6 +228,13 @@
   color: #666;
 }
 
+/* ========== 回到顶部按钮：始终显示 ========== */
+.backtop {
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
 /* ========== 暗色模式 ========== */
 body.night .post-nav-cover,
 [data-theme="dark"] .post-nav-cover,
@@ -277,8 +246,14 @@ body.night .wechat-share-qr,
 [data-theme="dark"] .wechat-share-qr {
   background: #2a2a2a;
 }
-body.night .share-icon-label,
-[data-theme="dark"] .share-icon-label,
+body.night .share-item,
+[data-theme="dark"] .share-item {
+  color: #eee;
+}
+body.night .share-item:hover,
+[data-theme="dark"] .share-item:hover {
+  background: #3a3a3a;
+}
 body.night .wechat-share-qr p,
 [data-theme="dark"] .wechat-share-qr p {
   color: #aaa;

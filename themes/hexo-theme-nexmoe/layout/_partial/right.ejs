@@ -64,36 +64,13 @@
         </button>
 
         <div class="share-panel" id="share-panel">
-            <div class="share-grid">
-                <a class="share-icon-item" data-platform="wechat">
-                    <span class="share-icon-circle share-icon-wechat">微</span>
-                    <span class="share-icon-label">微信</span>
-                </a>
-                <a class="share-icon-item" data-platform="qq">
-                    <span class="share-icon-circle share-icon-qq">Q</span>
-                    <span class="share-icon-label">QQ</span>
-                </a>
-                <a class="share-icon-item" data-platform="weibo">
-                    <span class="share-icon-circle share-icon-weibo">博</span>
-                    <span class="share-icon-label">微博</span>
-                </a>
-                <a class="share-icon-item" data-platform="twitter">
-                    <span class="share-icon-circle share-icon-x">X</span>
-                    <span class="share-icon-label">X</span>
-                </a>
-                <a class="share-icon-item" data-platform="facebook">
-                    <span class="share-icon-circle share-icon-fb">f</span>
-                    <span class="share-icon-label">Facebook</span>
-                </a>
-                <a class="share-icon-item" data-platform="linkedin">
-                    <span class="share-icon-circle share-icon-li">in</span>
-                    <span class="share-icon-label">LinkedIn</span>
-                </a>
-                <a class="share-icon-item" data-platform="copy">
-                    <span class="share-icon-circle share-icon-copy">链</span>
-                    <span class="share-icon-label">复制</span>
-                </a>
-            </div>
+            <a class="share-item" data-platform="wechat">微信</a>
+            <a class="share-item" data-platform="qq">QQ</a>
+            <a class="share-item" data-platform="weibo">微博</a>
+            <a class="share-item" data-platform="twitter">X (Twitter)</a>
+            <a class="share-item" data-platform="facebook">Facebook</a>
+            <a class="share-item" data-platform="linkedin">LinkedIn</a>
+            <a class="share-item" data-platform="copy">复制链接</a>
         </div>
 
         <div class="wechat-share-qr" id="wechat-share-qr">
@@ -125,7 +102,7 @@
             sharePanel.classList.remove('share-panel-open');
         }
         var qrBox = document.getElementById('wechat-share-qr');
-        if (qrBox && !qrBox.contains(e.target) && !e.target.closest('.share-icon-item[data-platform="wechat"]')) {
+        if (qrBox && !qrBox.contains(e.target) && e.target.getAttribute('data-platform') !== 'wechat') {
             qrBox.classList.remove('wechat-share-qr-open');
         }
     });
@@ -134,11 +111,10 @@
     var title = encodeURIComponent(document.title);
 
     sharePanel.addEventListener('click', function(e) {
-        var item = e.target.closest('.share-icon-item');
-        if (!item) return;
-        var platform = item.getAttribute('data-platform');
-        var shareUrl = '';
+        var platform = e.target.getAttribute('data-platform');
+        if (!platform) return;
 
+        var shareUrl = '';
         switch (platform) {
             case 'wechat':
                 var qrBox = document.getElementById('wechat-share-qr');
