@@ -19,13 +19,11 @@
   color: #555;
   white-space: nowrap;
 }
-
 .hexo-article-recommender-posts {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
   gap: 20px;
 }
-
 .hexo-article-recommender-card {
   background: #fff;
   border-radius: 10px;
@@ -42,7 +40,6 @@
   text-decoration: none;
   color: inherit;
 }
-
 .hexo-article-recommender-cover {
   width: 100%;
   padding-top: 56.25%;
@@ -58,7 +55,6 @@
   height: 100%;
   object-fit: cover;
 }
-
 .hexo-article-recommender-title {
   padding: 12px;
   font-size: 14px;
@@ -81,21 +77,28 @@
   color: rgba(255, 255, 255, 0.7) !important;
 }
 
-/* ========== 悬浮按钮 ========== */
+/* ========== 悬浮按钮【核心修复不等距】 ========== */
 .nexmoe-tool {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px; /* 统一垂直间距，可改为12/16 */
+  align-items: center;
+}
+/* 全部直接子元素清除所有上下外边距，根治间距错乱 */
+.nexmoe-tool > * {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
 }
 
 .post-nav-btn {
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
-  margin-top: 8px;
   padding: 0 !important;
   position: relative;
   overflow: visible !important;
 }
-
 .wechat-qr-btn {
   display: flex !important;
   align-items: center !important;
@@ -104,15 +107,18 @@
   overflow: visible !important;
   padding: 0 !important;
 }
-
 .share-toggle {
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
-  margin-top: 8px;
   padding: 0 !important;
   position: relative;
   overflow: visible !important;
+}
+/* 目录按钮清除原生margin干扰 */
+.nexmoe-tool > button.catalog {
+  margin: 0 !important;
+  overflow: unset;
 }
 
 .post-nav-btn svg,
@@ -273,7 +279,6 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #d0d4da;
   color: #fff;
 }
 .share-app[data-platform="wechat"] .share-ico { background: #07c160; }
@@ -340,13 +345,14 @@ body.share-lock {
   visibility: visible !important;
 }
 
-/* ========== 暗色模式 ========== */
+/* ========== 暗色模式统一适配（合并选择器，精简代码） ========== */
 body.night .post-nav-cover,
 [data-theme="dark"] .post-nav-cover,
 body.night .wechat-qr-panel,
 [data-theme="dark"] .wechat-qr-panel {
   background: #2a2a2a;
 }
+
 body.night .share-sheet,
 [data-theme="dark"] .share-sheet {
   background: #242424;
@@ -387,4 +393,10 @@ body.night .share-link,
 [data-theme="dark"] .share-link {
   background: #2c2c2c;
   color: #999;
+}
+
+/* 回到顶部按钮，清除a标签默认边距 */
+.nexmoe-tool > a.backtop {
+  margin: 0 !important;
+  padding: 0 !important;
 }
