@@ -8,25 +8,20 @@ coverHeight: 900
 favicon:
   href: /favicon.ico # 网站图标
   type: image/x-icon # 图标类型，可能的值有(image/png, image/vnd.microsoft.icon, image/x-icon, image/gif)
-
 function: # 功能开关，可选值（true,false）
   globalToc: true # 开启该功能会自动开启文章 TOC（文章目录） 功能
   wordCount: false # 是否开启文章字数统计 (true, false)
   copyCode: true # 是否允许复制代码块
-
 imageCDN: # 图片 CDN 功能
-  enable: false # 开启该功能  
+  enable: false # 开启该功能
   origin: /../../images/ # 图片原始目录
   to: https://cdn.jsdelivr.net/gh/nexmoe/nexmoe.github.io@latest/images/ # 图片 CDN 域名
-
 # 自定义样式，启用后可在站点的source文件夹下新建custom.css自定义站点样式
 customStyles:
   - custom.css
-  
+
 # 附加图标库 使用说明：https://docs.nexmoe.com/config/icon
 iconlib: # //at.alicdn.com/t/font_1038733_0xvrvpg9c0r.css
-
-
 menu:
     回到首页:
         - /
@@ -37,24 +32,23 @@ menu:
     天下无烟:
         - https://www.sipkt.com
         - icon-coffee
-
 widgets:
     - name: search
       enable: true
-      options: 
-        search: 
+      options:
+        search:
             type: local # 可选engine（用搜索引擎搜索）、swiftype、或local（本地搜索）
             url: https://cn.bing.com/search?q=site:fatu.cn # 搜索引擎地址，在type为swiftype时无效 e.g:https://www.google.com/search?q={你的博客链接}
             id: <swiftype-id> # swiftype的id，见启用教程。在type为engine时无效
     - name: link #settings: widgetLink
       enable: true
-      options: 
+      options:
         widgetLink: #链接组件
             - title: 关注我们的微信公众号
               img: /img/qrcode_wechat.jpg
     - name: social
       enable: true
-      options: 
+      options:
         social:
             微博:
                 - https://weibo.com/1724563327
@@ -66,11 +60,6 @@ widgets:
                 - icon-bilibili
                 - rgb(231, 106, 141)
                 - rgba(231, 106, 141, .1)
-            GitHub:
-                - https://github.com/PPTWang
-                - icon-github
-                - rgb(25, 23, 23)
-                - rgba(25, 23, 23, .1)
             知乎:
                 - https://www.zhihu.com/people/fatucn
                 - icon-zhihu
@@ -80,11 +69,11 @@ widgets:
       enable: true
     - name: tagcloud
       enable: true
-      options: 
+      options:
         maxTagcloud: 17  # 标签云组件显示的标签数量，0 表示不限制
     - name: hitokoto # 一言 widget
       enable: false
-      options: 
+      options:
         widgetHitokoto: # 一言组件
             loading_placeholder: '🚀 获取中...' # 正在一言时的占位符
             loading_error_placeholder: '🐞 获取失败...' # 加载一言失败时的占位符
@@ -99,32 +88,27 @@ widgets:
       enable: true
     - name: link #settings: widgetLink
       enable: true
-      options: 
+      options:
         widgetLink: #链接组件
             - title: 发图网
               img: https://r2.fatu.cn/Hexo/img/0.jpg
               link : https://www.jiawo8.com
-
 copyTip: "著作权归作者所有。\n商业转载请联系作者获得授权，非商业转载请注明出处。\n来源：%url" # 自定义复制版权文案,使用 %url 代替当前页面URL, 修改为false禁用
-
-slotHead: | 
+slotHead: |
   <script async src="https://www.googletagmanager.com/gtm.js?id=G-V828T5P9BG"></script>
   <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   </script>
-
-slotFooter: | 
-  
+slotFooter: |
 
 # 自定义侧边栏尾部内容
 slotSidebar: |
   <br><a target="_blank" href="https://www.jiawo8.com">jiawo8</a>
   <br><a target="_blank" href="https://www.sipkt.com">没人可以污染我们呼吸的空气</a>
-
 # 评论框插槽
-slotComment: | 
+slotComment: |
   <div id="twikoo"></div>
   <script src="https://cdn.jsdelivr.net/npm/twikoo@1.7.7/dist/twikoo.min.js"></script>
   <script>
@@ -133,11 +117,9 @@ slotComment: |
       el: '#twikoo',
     });
   </script>
-
-slotCopyright: | 
+slotCopyright: |
   <strong>版权声明：</strong>图片来自互联网。本站仅作转载。如有疑问请在下方留言告知。
-
-slotArticleEnd: | 
+slotArticleEnd: |
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2250060433025354"
      crossorigin="anonymous"></script>
   <ins class="adsbygoogle"

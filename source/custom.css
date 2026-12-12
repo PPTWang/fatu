@@ -400,3 +400,15 @@ body.night .share-link,
   margin: 0 !important;
   padding: 0 !important;
 }
+
+/* -------- 修复悬浮栏最后一个按钮间距偏大，压制主题toc-link自带margin -------- */
+.nexmoe-tool > a.backtop.toc-link {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  padding: 0 !important;
+}
+/* 兜底：容器内所有直接子元素，彻底清除外边距，覆盖主题任何全局样式 */
+.nexmoe-tool > * {
+  margin-block-start: 0 !important;
+  margin-block-end: 0 !important;
+}
