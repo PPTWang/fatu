@@ -2,7 +2,7 @@
 title: 刘颖镟晒出自我最新写真照——发现香港的城市魅力
 date: 2026-12-12 00:00:00
 tags: 刘颖镟
-cover: https://r2.fatu.cn/blog/liuyinxuan_261212/8d383126-91b8-4ded-874f-5a189e2e9c2f.jpg
+cover: https://r2.fatu.cn/blog/liuyinxuan_261212/eca24738-c89b-40f3-81b2-8ceca75669b6.jpg
 categories:
   - 写真欣赏
 ---

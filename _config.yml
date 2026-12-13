@@ -131,3 +131,8 @@ article_recommender:
 
 sitemap:
   path: sitemap.xml
+
+search:
+  path: search.json
+  field: post
+  content: true

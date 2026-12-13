@@ -2,7 +2,7 @@
 title: 清埜桐写真集《KIRI》：18岁的“异国感”丰腴，把熟女曲线穿成了日常松弛
 date: 2026-12-12 00:00:00
 tags: 清埜桐
-cover: https://r2.fatu.cn/blog/Seino_Kiri_261212/06391865-4aea-4ffb-87a8-78fc09ffb169.jpg
+cover: https://r2.fatu.cn/blog/Seino_Kiri_261212/b785a6b4-6087-4647-b952-315e96e451cb.jpg
 categories:
   - 写真欣赏
 ---
