@@ -9,7 +9,6 @@ categories:
 ## 简介：
 真野惠里菜，1991年4月11日出生于日本神奈川县座间市，日本流行乐女歌手、影视演员。
 
-http://www.idolfile.com/
 <table>
   <tbody>
     <tr>

@@ -8,8 +8,6 @@ categories:
 ---
 ## 简介：
 筱田麻里子，1986年3月11日出生于福冈县前原市。前女子偶像团体AKB48Team A第二任队长，神七成员之一。
-
-http://akb48m.blogspot.com/http://akb48m.blogspot.com/http://akb48m.blogspot.com/http://akb48m.blogspot.com/http://akb48m.blogspot.com/http://akb48m.blogspot.com/http://akb48m.blogspot.com/http://akb48m.blogspot.com/http://akb48m.blogspot.com/http://akb48m.blogspot.com/http://akb48m.blogspot.com/http://akb48m.blogspot.com/http://akb48m.blogspot.com/
 <table>
   <tbody>
     <tr>

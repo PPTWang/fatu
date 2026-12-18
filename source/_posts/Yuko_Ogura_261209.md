@@ -8,8 +8,6 @@ categories:
 ---
 ## 简介：
 小仓优子（Yuko Ogura），1983年11月1日出生于日本千叶县茂原市萩原町，毕业于日本法政大学文学系临床心理学专业，日本女演员、歌手、模特、电视艺人。
-
-Westwind ScanWestwind ScanWestwind ScanWestwind ScanWestwind ScanWestwind ScanWestwind Scan
 <table>
   <tbody>
     <tr>
